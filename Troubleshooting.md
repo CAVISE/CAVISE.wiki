@@ -2,12 +2,16 @@
 
 Ensure the city has changed in Carla, then retry the scenario.
 
+---
+
 **OpenCDA Error: "No module named ‘opencood.utils.box_overlaps’"**
 
 ```bash
 cd OpenCOOD
 python opencood/utils/setup.py build_ext --inplace
 ```
+
+---
 
 **Display Errors in Artery**
 
