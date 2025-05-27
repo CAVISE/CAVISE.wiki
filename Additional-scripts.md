@@ -90,7 +90,7 @@ These buttons are the primary actions you will use in this form. Each button wil
                                                                       
     Shows hardware resources used by the container and his logs in real-time mode
 
-## (Additionally) Generate Compose Configs
+## Generate Compose Configs
                                     
 #### CAVISE docker-compose generator. This tool is used to dynamically
 
@@ -115,7 +115,7 @@ these might be extended further.
     --template-path PATH    path, where template files are looked up.
     --environment-path PATH path, where .env files are looked up.
 
-## (Additionally) Scenario Manager
+## Scenario Manager
                                     
 This panel is designed for sending API requests and displaying the responses. It consists of several key components:
 
