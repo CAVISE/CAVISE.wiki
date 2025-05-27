@@ -51,7 +51,7 @@ python interface.py
 
 Go to **Admin Panel → Simulator Control Panel**, then click **Build**.
 
-## Running Individual Components
+# Running Individual Components
 
 ### Carla
 
