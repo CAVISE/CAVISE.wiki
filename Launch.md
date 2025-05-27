@@ -19,7 +19,6 @@ Other Docker Compose commands:
 
 ```bash
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf restart <service-name>
-
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <service-name>
 ```
 
