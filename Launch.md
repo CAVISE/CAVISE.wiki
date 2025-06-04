@@ -135,7 +135,7 @@ Run cooperative perception models:
 
 ```bash
 python opencda.py -t rsu_check --cosim --free-spectator \
---with-coperception --model-dir opencda/coperception_models/point_pillar_where2comm_v2xset --fusion-method intermediate
+--with-coperception --model-dir opencda/coperception_models/pointpillar-where2comm-v2xset-50 --fusion-method intermediate
 ```
 
 For help:
