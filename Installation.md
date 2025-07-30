@@ -13,7 +13,6 @@ pip3 install -r requirements.txt
 ## Install Required Repositories
 
 ```bash
-cd highly_accurate-cda-ise
 ./setup.py
 ```
 
