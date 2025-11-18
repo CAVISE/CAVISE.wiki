@@ -85,6 +85,12 @@ This is the easiest way to start all required services.
 
 > You do **not** need to manually build or run the CARLA container.
 
+Build everything:
+
+```
+./run.sh build
+```
+
 Start everything:
 
 ```
