@@ -51,35 +51,6 @@ source paths.conf
 
 # ✔️ Build and Run the Simulator
 
-## CARLA
-
-Start Carla:
-
-```
-./CarlaUE4.exe
-```
-
-Low-quality rendering:
-
-```
-./CarlaUE4.exe --quality-level=Low
-```
-
-Headless mode:
-
-```
-./CarlaUE4.exe -RenderOffScreen
-```
-
-Change map or weather:
-
-```
-python ./PythonAPI/util/config.py --map Town06
-python ./PythonAPI/util/config.py --weather ClearNoon
-```
-
----
-
 ## Using `run.sh` (Recommended)
 
 This is the easiest way to start all required services.
@@ -129,6 +100,37 @@ Other commands:
 ```
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf restart <service-name>
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <service-name>
+```
+
+---
+
+# ✔️ Build and Run the Simulator
+
+## CARLA
+
+Start Carla:
+
+```
+./CarlaUE4.exe
+```
+
+Low-quality rendering:
+
+```
+./CarlaUE4.exe --quality-level=Low
+```
+
+Headless mode:
+
+```
+./CarlaUE4.exe -RenderOffScreen
+```
+
+Change map or weather:
+
+```
+python ./PythonAPI/util/config.py --map Town06
+python ./PythonAPI/util/config.py --weather ClearNoon
 ```
 
 ---
