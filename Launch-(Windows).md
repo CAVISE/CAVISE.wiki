@@ -1,7 +1,6 @@
-# Build and Run the Simulator
+# ✔️ Installation
 
-## CARLA
-
+## Install Carla
 1. Download **CARLA** for Windows from the official releases.
 2. (Optional) Move the contents of `AdditionalMaps_0.9.X` into:
    `CARLA_0.9.X/WindowsNoEditor`
@@ -34,7 +33,25 @@ python .\PythonAPI\util\config.py --map Town06
 --carla-host host.docker.internal
 ```
 
-### Additional CARLA Commands
+## WSL
+
+Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
+
+Clone the project into your working directory, then run:
+
+```
+python3 -m venv venv
+source ./venv/bin/activate
+pip install -r requirements.txt
+source paths.conf
+./setup.py
+```
+
+---
+
+# Build and Run the Simulator
+
+## CARLA
 
 Start Carla:
 
@@ -59,22 +76,6 @@ Change map or weather:
 ```
 python ./PythonAPI/util/config.py --map Town06
 python ./PythonAPI/util/config.py --weather ClearNoon
-```
-
----
-
-## WSL
-
-Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
-
-Clone the project into your working directory, then run:
-
-```
-python3 -m venv venv
-source ./venv/bin/activate
-pip install -r requirements.txt
-source paths.conf
-./setup.py
 ```
 
 ---
