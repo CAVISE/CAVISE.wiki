@@ -6,8 +6,7 @@
    `CARLA_0.9.X/WindowsNoEditor`
 3. In the `WindowsNoEditor` directory, create and activate a Python virtual environment (ensure your Python version matches CARLA’s requirements):
 
-```
-powershell
+```powershell
 python -m venv venv
 # or
 py -3.10 -m venv venv
