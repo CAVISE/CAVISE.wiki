@@ -28,7 +28,7 @@ pip install carla==0.9.X numpy psutil py-cpuinfo pygame python-tr
 python .\PythonAPI\util\config.py --map Town06
 ```
 
-6. CARLA is now ready. When running OpenCDA scenarios, specify:
+6. CARLA is now ready. When running OpenCDA scenarios from inside the opencda container (using python opencda.py), you must specify
 
 ```
 --carla-host host.docker.internal
