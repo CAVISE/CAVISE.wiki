@@ -16,13 +16,13 @@ pip install carla==0.9.X numpy psutil py-cpuinfo pygame python-tr
 
 4. Start CARLA from the main directory:
 
-```
+```powershell
 ./CarlaUE4.exe
 ```
 
 5. Verify the Python API:
 
-```
+```powershell
 python .\PythonAPI\util\config.py --map Town06
 ```
 
@@ -38,7 +38,7 @@ Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be ava
 
 Clone the project into your working directory, then run:
 
-```
+```bash
 python3 -m venv venv
 source ./venv/bin/activate
 pip install -r requirements.txt
@@ -58,19 +58,19 @@ This is the easiest way to start all required services.
 
 Build everything:
 
-```
+```bash
 ./run.sh build
 ```
 
 Start everything:
 
-```
+```bash
 ./run.sh up
 ```
 
 Run only specific services:
 
-```
+```bash
 ./run.sh build <service-name>
 ./run.sh up <service-name>
 ./run.sh restart <service-name>
@@ -83,20 +83,20 @@ Run only specific services:
 
 Build and run all components:
 
-```
+```bash
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf build
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf up -d
 ```
 
 Run specific services:
 
-```
+```bash
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf up -d <service-name>
 ```
 
 Other commands:
 
-```
+```bash
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf restart <service-name>
 docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <service-name>
 ```
@@ -109,25 +109,25 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 Start Carla:
 
-```
+```powershell
 ./CarlaUE4.exe
 ```
 
 Low-quality rendering:
 
-```
+```powershell
 ./CarlaUE4.exe --quality-level=Low
 ```
 
 Headless mode:
 
-```
+```powershell
 ./CarlaUE4.exe -RenderOffScreen
 ```
 
 Change map or weather:
 
-```
+```powershell
 python ./PythonAPI/util/config.py --map Town06
 python ./PythonAPI/util/config.py --weather ClearNoon
 ```
@@ -138,19 +138,19 @@ python ./PythonAPI/util/config.py --weather ClearNoon
 
 Enter the SUMO container:
 
-```
+```bash
 docker exec -it sumo bash
 ```
 
 Start SUMO:
 
-```
+```bash
 sumo-gui -c /path/to/scenario.sumocfg --remote-port <port> --num-clients <n>
 ```
 
 Example:
 
-```
+```bash
 sumo-gui -c assets/rsu_check/rsu_check.sumocfg --remote-port 3000 --num-clients 2
 ```
 
@@ -160,31 +160,31 @@ sumo-gui -c assets/rsu_check/rsu_check.sumocfg --remote-port 3000 --num-clients 
 
 Enter the container:
 
-```
+```bash
 docker exec -it opencda bash
 ```
 
 Run a scenario:
 
-```
+```bash
 python opencda.py -t rsu_check --carla-host host.docker.internal
 ```
 
 Run SUMO during simulation:
 
-```
+```bash
 python opencda.py -t rsu_check --cosim --carla-host host.docker.internal
 ```
 
 Free camera:
 
-```
+```bash
 python opencda.py -t rsu_check --cosim --free-spectator --carla-host host.docker.internal
 ```
 
 Run cooperative perception models:
 
-```
+```bash
 python opencda.py -t rsu_check --cosim --free-spectator \
 --with-coperception --model-dir opencda/coperception_models/pointpillar-where2comm-v2xset-50 \
 --fusion-method intermediate --carla-host host.docker.internal
@@ -192,7 +192,7 @@ python opencda.py -t rsu_check --cosim --free-spectator \
 
 Help:
 
-```
+```bash
 python opencda.py -h
 ```
 
@@ -202,19 +202,19 @@ python opencda.py -h
 
 Enter the Artery container:
 
-```
+```bash
 docker exec -it artery bash
 cd build/Release/
 ```
 
 Run scenario:
 
-```
+```bash
 cmake --build . --target run_realistic_town06_cosim
 ```
 
 Start SUMO first, then run the OpenCDA scenario:
 
-```
+```bash
 python opencda.py -t realistic_town06_cosim -c --with-capi --carla-host host.docker.internal
 ```
