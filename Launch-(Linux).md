@@ -73,7 +73,7 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 ---
 
-# Running Individual Components
+# ✔️ Running Individual Components
 
 ## CARLA
 
