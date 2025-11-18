@@ -2,6 +2,12 @@
 
 ## Using `run.sh` (Recommended)
 
+Build everything:
+
+```
+./run.sh build
+```
+
 Start everything:
 
 ```
