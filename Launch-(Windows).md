@@ -49,7 +49,7 @@ source paths.conf
 
 ---
 
-# Build and Run the Simulator
+# ✔️ Build and Run the Simulator
 
 ## CARLA
 
