@@ -204,17 +204,48 @@ Enter the Artery container:
 
 ```bash
 docker exec -it artery bash
-cd build/Release/
 ```
 
-Run scenario:
+Then, ensure cached build directory exists:
 
 ```bash
-cmake --build . --target run_realistic_town06_cosim
+ls /cached-build/Debug
+```
+
+Upon container start, working directory with source code gets mounted to */workspaces/artery* (mimics devcontainer layout).
+You may run builds and start Artery from there. To run build, use the following template:
+
+```bash
+cd /workspaces/artery
+./tools/build.py -cb --build-dir /cached-build <any other build args>
+```
+
+Make sure to re-run this after changing any part in Artery source code. To run the simulation, use (Qt frontend):
+
+```bash
+./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario>
+```
+
+Or, more lightweight version (Pure command line frontend):
+
+```bash
+./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario> -u Cmdenv
+```
+
+With any configuration different to general:
+
+```bash
+./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario>k -u Cmdenv -c <configuration>
+```
+
+You may also use CMake (Beware, killing OMNeT++ instance in this case is much harder):
+
+```bash
+cmake --build /cached-build/Debug --target run_<scenario>
 ```
 
 Start SUMO first, then run the OpenCDA scenario:
 
 ```bash
-python opencda.py -t realistic_town06_cosim -c --with-capi --carla-host host.docker.internal
+python opencda.py -t <scenario> -c --with-capi
 ```
