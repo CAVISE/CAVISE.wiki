@@ -1,6 +1,6 @@
-# Installation
+# 1. Installation
 
-## Install Carla (Only for Windows)
+## 1.1 Install Carla (Only for Windows)
 1. Download **CARLA** for Windows from the official releases.
 2. (Optional) Move the contents of `AdditionalMaps_0.9.X` into:
    `CARLA_0.9.X/WindowsNoEditor`
@@ -32,9 +32,9 @@ python .\PythonAPI\util\config.py --map Town06
 --carla-host host.docker.internal
 ```
 
-## Install Dependencies
+## 1.2 Install Dependencies
 
-## WSL (Windows)
+### 1.2.1 WSL (Windows)
 > Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
 > Ensure you have Python 3.10 or higher installed
 Clone the project into your working directory, then run:
@@ -45,7 +45,7 @@ source ./venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Linux
+### 1.2.2 Linux
 > Ensure you have Python 3.10 or higher installed
 ```bash
 python3 -m venv venv
@@ -53,7 +53,7 @@ source ./venv/bin/activate
 pip3 install -r requirements.txt
 ```
 
-## Install Required Repositories
+## 1.3 Install Required Repositories
 
 ```bash
 source paths.conf
