@@ -1,4 +1,4 @@
-# ✔️ Installation
+# Installation
 
 ## Install Dependencies
 
@@ -22,7 +22,7 @@ To install specific repositories:
 ./setup.py opencda
 ```
 
-# ✔️ Build and Run the Simulator
+# Build and Run the Simulator
 
 ## Using `run.sh` (Recommended)
 
@@ -73,7 +73,7 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 ---
 
-# ✔️ Running Individual Components
+# Running Individual Components
 
 ## CARLA
 
