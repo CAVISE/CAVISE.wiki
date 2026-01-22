@@ -1,18 +1,62 @@
 # Installation
 
+## Install Carla (Only for Windows)
+1. Download **CARLA** for Windows from the official releases.
+2. (Optional) Move the contents of `AdditionalMaps_0.9.X` into:
+   `CARLA_0.9.X/WindowsNoEditor`
+3. In the `WindowsNoEditor` directory, create and activate a Python virtual environment (ensure your Python version matches CARLA’s requirements):
+
+```powershell
+python -m venv venv
+# or
+py -3.10 -m venv venv
+.\venv\Scripts\activate
+pip install carla==0.9.X numpy psutil py-cpuinfo pygame python-tr
+```
+
+4. Start CARLA from the main directory:
+
+```powershell
+./CarlaUE4.exe
+```
+
+5. Verify the Python API:
+
+```powershell
+python .\PythonAPI\util\config.py --map Town06
+```
+
+6. CARLA is now ready. When running OpenCDA scenarios from inside the opencda container (using python opencda.py), you must specify
+
+```
+--carla-host host.docker.internal
+```
+
 ## Install Dependencies
 
-Ensure you have Python 3.10 or higher installed:
+## WSL (Windows)
+> Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
+> Ensure you have Python 3.10 or higher installed
+Clone the project into your working directory, then run:
 
 ```bash
 python3 -m venv venv
-source venv/bin/activate
+source ./venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Linux
+> Ensure you have Python 3.10 or higher installed
+```bash
+python3 -m venv venv
+source ./venv/bin/activate
 pip3 install -r requirements.txt
 ```
 
 ## Install Required Repositories
 
 ```bash
+source paths.conf
 ./setup.py
 ```
 
