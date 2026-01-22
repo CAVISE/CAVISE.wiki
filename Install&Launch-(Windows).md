@@ -1,4 +1,4 @@
-# ✔️ Installation
+# Installation
 
 ## Install Carla
 1. Download **CARLA** for Windows from the official releases.
@@ -48,7 +48,7 @@ source paths.conf
 
 ---
 
-# ✔️ Build and Run the Simulator
+# Build and Run the Simulator
 
 ## Using `run.sh` (Recommended)
 
@@ -103,7 +103,7 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 ---
 
-# ✔️ Build and Run the Simulator
+# Build and Run the Simulator
 
 ## CARLA
 
