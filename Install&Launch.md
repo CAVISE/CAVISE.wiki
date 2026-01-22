@@ -211,6 +211,8 @@ sumo-gui -c assets/rsu_check/rsu_check.sumocfg --remote-port 3000 --num-clients 
 
 ## 3.4 OpenCDA
 
+> On Windows, you need to specify the `--carla-host host.docker.internal` parameter
+
 Enter the OpenCDA container:
 
 ```bash
@@ -238,9 +240,8 @@ python opencda.py -t rsu_check --cosim --free-spectator
 Run cooperative perception models:
 
 ```bash
-python opencda.py -t rsu_check --cosim --free-spectator \
---with-coperception --model-dir opencda/coperception_models/pointpillar-where2comm-v2xset-50 \
---fusion-method intermediate
+python opencda.py -t rsu_check --cosim --with-coperception \
+--model-dir opencda/coperception_models/pointpillar-where2comm-v2xset-50 --fusion-method intermediate
 ```
 
 Help:
