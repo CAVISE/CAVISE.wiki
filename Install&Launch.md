@@ -72,6 +72,8 @@ To install specific repositories:
 
 ## 2.1 Using `run.sh` (Recommended)
 
+> You do **not** need to manually build or run the CARLA container on Windows.
+
 Build everything:
 
 ```bash
@@ -121,7 +123,7 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 # 3. Running Individual Components
 
-## 3.1 CARLA
+## 3.1 CARLA (Linux)
 
 Enter the CARLA container:
 
