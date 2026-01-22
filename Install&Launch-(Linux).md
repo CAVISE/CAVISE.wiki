@@ -35,9 +35,9 @@ python .\PythonAPI\util\config.py --map Town06
 ## 1.2 Install Dependencies
 
 ### 1.2.1 WSL (Windows)
-> TIP: Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
+> Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
 
-> TIP: Ensure you have Python 3.10 or higher installed
+> Ensure you have Python 3.10 or higher installed
 
 Clone the project into your working directory, then run:
 
@@ -68,9 +68,9 @@ To install specific repositories:
 ./setup.py opencda
 ```
 
-# Build and Run the Simulator
+# 2. Build and Run the Simulator
 
-## Using `run.sh` (Recommended)
+## 2.1 Using `run.sh` (Recommended)
 
 Build everything:
 
@@ -95,7 +95,7 @@ Run specific services:
 
 ---
 
-## Using Docker Compose
+## 2.2 Using Docker Compose
 
 Build and start all components:
 
@@ -119,9 +119,9 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 ---
 
-# Running Individual Components
+# 3. Running Individual Components
 
-## CARLA
+## 3.1 CARLA
 
 Enter the CARLA container:
 
@@ -156,7 +156,7 @@ Change map or weather:
 
 ---
 
-## SUMO
+## 3.2 SUMO
 
 Enter the SUMO container:
 
@@ -178,7 +178,7 @@ sumo-gui -c assets/rsu_check/rsu_check.sumocfg --remote-port 3000 --num-clients 
 
 ---
 
-## OpenCDA
+## 3.3 OpenCDA
 
 Enter the OpenCDA container:
 
@@ -220,7 +220,7 @@ python opencda.py -h
 
 ---
 
-## Artery
+## 3.4 Artery
 
 Enter the Artery container:
 
