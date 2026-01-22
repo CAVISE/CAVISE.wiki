@@ -123,7 +123,36 @@ docker compose -f dc-configs/docker-compose.yml --env-file paths.conf down <serv
 
 # 3. Running Individual Components
 
-## 3.1 CARLA (Linux)
+## 3.1 CARLA (Windows)
+
+Start CARLA:
+
+```bash
+./CarlaUE4.exe
+```
+
+Low-quality rendering:
+
+```bash
+./CarlaUE4.exe --quality-level=Low
+```
+
+Headless mode:
+
+```bash
+./CarlaUE4.exe -RenderOffScreen
+```
+
+Change map or weather:
+
+```bash
+python .\PythonAPI\util\config.py --map Town06
+python .\PythonAPI\util\config.py --weather ClearNoon
+```
+
+---
+
+## 3.2 CARLA (Linux)
 
 Enter the CARLA container:
 
@@ -158,7 +187,7 @@ Change map or weather:
 
 ---
 
-## 3.2 SUMO
+## 3.3 SUMO
 
 Enter the SUMO container:
 
@@ -180,7 +209,7 @@ sumo-gui -c assets/rsu_check/rsu_check.sumocfg --remote-port 3000 --num-clients 
 
 ---
 
-## 3.3 OpenCDA
+## 3.4 OpenCDA
 
 Enter the OpenCDA container:
 
@@ -222,7 +251,7 @@ python opencda.py -h
 
 ---
 
-## 3.4 Artery
+## 3.5 Artery
 
 Enter the Artery container:
 
