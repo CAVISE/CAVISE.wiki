@@ -35,9 +35,9 @@ python .\PythonAPI\util\config.py --map Town06
 ## 1.2 Install Dependencies
 
 ### 1.2.1 WSL (Windows)
-> Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
+> TIP: Ensure WSL is installed (tested on WSL2, Ubuntu 24.04.1 LTS). Docker must be available in WSL.
 
-> Ensure you have Python 3.10 or higher installed
+> TIP: Ensure you have Python 3.10 or higher installed
 
 Clone the project into your working directory, then run:
 
