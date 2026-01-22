@@ -1,6 +1,6 @@
 # 1. Installation
 
-## 1.1 Install Carla (Only for Windows)
+## 1.1 Install Carla (Windows)
 1. Download **CARLA** for Windows from the official releases.
 2. (Optional) Move the contents of `AdditionalMaps_0.9.X` into:
    `CARLA_0.9.X/WindowsNoEditor`
