@@ -241,7 +241,7 @@ Run cooperative perception models:
 
 ```bash
 python opencda.py -t rsu_check --cosim --with-coperception \
---model-dir opencda/coperception_models/pointpillar-where2comm-v2xset-50 --fusion-method intermediate
+--model-dir opencda/coperception_models/pointpillar-where2comm-intermediate-v2xset-50 --fusion-method intermediate
 ```
 
 Help:
