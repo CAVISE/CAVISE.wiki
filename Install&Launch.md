@@ -57,16 +57,85 @@ pip3 install -r requirements.txt
 
 ## 1.3 Install Required Repositories
 
+Before running the setup script, ensure the base paths are configured:
+
 ```bash
 source paths.conf
+```
+
+### Install All Repositories (Interactive Version Selection)
+
+```bash
 ./setup.py
 ```
 
-To install specific repositories:
+---
+
+### Install a Specific Repository
+
+Clone only `opencda`:
 
 ```bash
 ./setup.py opencda
 ```
+
+Clone only `artery`:
+
+```bash
+./setup.py artery
+```
+
+---
+
+### Install with Explicit Version (Branch or Tag)
+
+You can skip the interactive prompt by specifying a version directly.
+
+#### opencda
+
+```bash
+./setup.py -o main
+```
+
+or
+
+```bash
+./setup.py --opencda-version v0.1.0
+```
+
+#### artery
+
+```bash
+./setup.py -a develop
+```
+
+or
+
+```bash
+./setup.py --artery-version v0.1.0
+```
+
+---
+
+### Install Specific Repository with Specific Version
+
+```bash
+./setup.py opencda -o v0.1.0
+```
+
+```bash
+./setup.py artery -a develop
+```
+
+---
+
+### Install Both with Explicit Versions
+
+```bash
+./setup.py -o main -a develop
+```
+
+---
 
 # 2. Build and Run the Simulator
 
