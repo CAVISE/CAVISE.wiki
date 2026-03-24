@@ -270,6 +270,12 @@ Start SUMO:
 sumo-gui -c /path/to/scenario.sumocfg --remote-port <port> --num-clients <n>
 ```
 
+Start SUMO in non-GUI mode:
+
+```bash
+sumo -c /path/to/scenario.sumocfg --remote-port <port> --num-clients <n>
+```
+
 Example:
 
 ```bash
@@ -360,6 +366,13 @@ With any configuration different to general:
 ```bash
 ./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario>k -u Cmdenv -c <configuration>
 ```
+
+For example, you can run the base CAPI scenario:
+
+```bash
+./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/capi -u Cmdenv
+```
+> The capi scenario is a base setup and can be used with any OpenCDA scenario.
 
 You may also use CMake (Beware, killing OMNeT++ instance in this case is much harder):
 
