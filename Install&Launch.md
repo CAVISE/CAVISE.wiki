@@ -364,7 +364,7 @@ Or, more lightweight version (Pure command line frontend):
 With any configuration different to general:
 
 ```bash
-./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario>k -u Cmdenv -c <configuration>
+./tools/run_artery.py -l /cached-build/Debug/run-artery.ini -s scenarios/<scenario> -u Cmdenv -c <configuration>
 ```
 
 For example, you can run the base CAPI scenario:
