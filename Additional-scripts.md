@@ -122,7 +122,7 @@ python scripts/polyconvert_carla.py \
 
 ## CARLA spectator utilities
 
-We also provides small helper scripts for reading and setting the CARLA spectator position.
+We also provide small helper scripts for reading and setting the CARLA spectator position.
 
 ### Get spectator position
 
